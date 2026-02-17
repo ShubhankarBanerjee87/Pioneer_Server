@@ -1,0 +1,6 @@
+@Pioneer.Api_HostAddress = http://localhost:5101
+
+GET {{Pioneer.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
