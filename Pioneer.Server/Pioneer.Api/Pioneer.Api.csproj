@@ -15,4 +15,8 @@
     <ProjectReference Include="..\Pioneer.Infrastructure\Pioneer.Infrastructure.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Controllers\" />
+  </ItemGroup>
+
 </Project>
